@@ -1,4 +1,4 @@
-name = "ddns"
+name = "cf-ddns-worker"
 main = "src/index.js"
 compatibility_date = "2024-04-01"
 workers_dev = false
